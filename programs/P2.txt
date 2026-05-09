@@ -1,0 +1,15 @@
+.name P2
+.arrival 2
+.Ci 4
+.Pi 6
+
+.code
+LOAD var
+ADD #2
+SYSCALL 1
+SYSCALL 0
+.endcode
+
+.data
+var 5
+.enddata

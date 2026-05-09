@@ -1,0 +1,16 @@
+.name P3
+.arrival 0
+.Ci 12
+.Pi 8
+
+.code
+LOAD var
+loop: SUB #1
+SYSCALL 1
+BRPOS loop
+SYSCALL 0
+.endcode
+
+.data
+var 10
+.enddata

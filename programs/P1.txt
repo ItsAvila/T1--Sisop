@@ -1,0 +1,16 @@
+.name P1
+.arrival 0
+.Ci 5
+.Pi 7
+
+.code
+LOAD var
+ponto1: SUB #1
+SYSCALL 1
+BRPOS ponto1
+SYSCALL 0
+.endcode
+
+.data
+var 3
+.enddata
